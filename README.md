@@ -30,13 +30,13 @@ A beginner-friendly CI/CD platform that automates application deployment using *
 
 ---
 
-### 🔐 Post-Quantum Secure Chat
+### 🔐 QuantumShield
 
-A secure communication system implementing **ML-KEM-768** for quantum-resistant key exchange and **AES-256** for encrypted messaging.
+A quantum-resistant secure messaging system built during a cybersecurity internship, leveraging ML-KEM-768, ML-DSA, and AES-256 to protect communication against both classical and post-quantum attacks.
 
 **Tech Stack**
 
-`C` `liboqs` `ML-KEM-768` `AES-256` `SeedLabs` `Kali Linux`
+`C` `liboqs` `ML-KEM-768` `ML-DSA` `AES-256` `OpenSSL` `Kali Linux` `Wireshark`
 
 ---
 
