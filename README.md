@@ -11,17 +11,17 @@
 
 ## About Me
 
-- 🎓 Computer Science Student studying at B.N.M. Institute of Technology
-- 💻 Passionate about Full-Stack Development & Cybersecurity
-- 🔐 Interested in Post-Quantum Cryptography & Secure Systems
-- 🚀 Currently building scalable web applications and DevOps tools
-- 🌱 Always learning new technologies and contributing to open source
+- Computer Science Student studying at B.N.M. Institute of Technology
+- Passionate about Full-Stack Development & Cybersecurity
+- Interested in Post-Quantum Cryptography & Secure Systems
+- Currently building scalable web applications and DevOps tools
+- Always learning new technologies and contributing to open source
 
 ---
 
 ## Featured Projects
 
-### 🚀 DeployX
+### DeployX
 A beginner-friendly CI/CD platform that automates application deployment using **Node.js, Express, TypeScript, Docker, AWS EC2, and GitHub Actions**.
 
 **Tech Stack**
@@ -30,7 +30,7 @@ A beginner-friendly CI/CD platform that automates application deployment using *
 
 ---
 
-### 🔐 QuantumShield
+### QuantumShield
 
 A quantum-resistant secure messaging system built during a cybersecurity internship, leveraging ML-KEM-768, ML-DSA, and AES-256 to protect communication against both classical and post-quantum attacks.
 
@@ -40,7 +40,7 @@ A quantum-resistant secure messaging system built during a cybersecurity interns
 
 ---
 
-### 🏦 SecureBank
+### SecureBank
 
 A secure banking web application focused on authentication, authorization, secure transactions, and modern web security best practices.
 
@@ -98,6 +98,6 @@ A secure banking web application focused on authentication, authorization, secur
 
 ---
 
-⭐ *"Building secure, scalable, and impactful software one project at a time."*
+*"Building secure, scalable, and impactful software one project at a time."*
 
 📧 **Email:** **kushalmajiwork@gmail.com**
