@@ -9,7 +9,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - 🎓 Computer Science Student studying at B.N.M. Institute of Technology
 - 💻 Passionate about Full-Stack Development & Cybersecurity
@@ -19,7 +19,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🚀 DeployX
 A beginner-friendly CI/CD platform that automates application deployment using **Node.js, Express, TypeScript, Docker, AWS EC2, and GitHub Actions**.
@@ -50,7 +50,7 @@ A secure banking web application focused on authentication, authorization, secur
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -78,7 +78,7 @@ A secure banking web application focused on authentication, authorization, secur
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 <p align="left">
 
