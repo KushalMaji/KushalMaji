@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Kushal Maji</h1>
+<h1 align="center">Hi, I'm Kushal Maji</h1>
 <h3 align="center">Full-Stack Developer | Cybersecurity Enthusiast | DSA Enthusiast</h3>
 
 <p align="center">
