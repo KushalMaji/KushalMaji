@@ -71,4 +71,5 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 </a>
 </br>
 <a href=kushalmajiwork@gmail.com>
+  email
 </a>
