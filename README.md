@@ -25,7 +25,6 @@ I like work that sits close to the foundations: the pipelines that ship software
 Most of my code is TypeScript, with Java and shell where the problem calls for it. I build projects end to end, from the first commit to a live deployment, and I share the work in public.
 
 <br/>
-<br/>
 
 ## 02 / Projects
 
@@ -53,7 +52,6 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 </table>
 
 <br/>
-<br/>
 
 ## 03 / Stack
 
@@ -67,7 +65,6 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 <img src="https://img.shields.io/badge/Shell-000000?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Shell" />
 
 <br/>
-<br/>
 
 ## 04 / Activity
 
@@ -75,7 +72,6 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 &nbsp;
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushalMaji&layout=compact&hide_border=true&theme=transparent&title_color=8b5cf6&text_color=8b949e" alt="Top languages" />
 
-<br/>
 <br/>
 
 ## 05 / Contact
