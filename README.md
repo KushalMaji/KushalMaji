@@ -1,115 +1,34 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · kushalmaji</sub></p>
-<h1>Kushal</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/kushalmaji">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/183573803?u=6545fd8422945b0f0cd53cbba1a45771c8c1c51f&amp;v=4" width="180" alt="Kushal GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · Shell · C</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>55 contributions · 11 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>55</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<h1 align="center">Hi, I'm Kushal 👋</h1>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kushalmaji"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Kushal GitHub proof metrics" />
-</picture></a>
+  Building useful software and sharing the work in public.
 </p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&repos=kushalmaji%2FCC1%2Ckushalmaji%2FCC%2Ckushalmaji%2FShortLink%2Ckushalmaji%2FQuantumShield&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&repos=kushalmaji%2FCC1%2Ckushalmaji%2FCC%2Ckushalmaji%2FShortLink%2Ckushalmaji%2FQuantumShield&v=recruiter-projects-1&mode=dark" width="100%" alt="Kushal selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/KushalMaji/CC1">CC1</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/KushalMaji/CC1">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/KushalMaji/CC">CC</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KushalMaji/ShortLink">ShortLink</a></h3><p>Socket-based URL shortener with click analytics, built in pure Java (no frameworks): a raw TCP protocol server, an HTTP gateway on ServerSocket, and a</p><p><sub>Shell · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KushalMaji/QuantumShield">QuantumShield</a></h3><p>A secure real-time chat application implementing Post-Quantum Cryptography (ML-KEM) with end-to-end encrypted messaging, file sharing, and Socket.IO p</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Kushal technology stack" />
-</picture>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>96% of public code</sub></td>
-<td width="20%" align="center"><strong>Shell</strong><br /><sub>1% of public code</sub></td>
-<td width="20%" align="center"><strong>C</strong><br /><sub>1% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
-<td width="20%" align="center"><strong>Batchfile</strong><br /><sub>0% of public code</sub></td>
-</tr>
-</table>
+---
 
-<h2>Consistency signal</h2>
+### 🔧 Selected work
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kushalmaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183573803%3Fu%3D6545fd8422945b0f0cd53cbba1a45771c8c1c51f%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Kushal contribution activity" />
-</picture>
-</p>
+**[DeployX](https://github.com/KushalMaji/DeployX)**
+CI/CD platform to build, containerize and deploy Node.js/Express apps using Docker, GitHub Actions and AWS EC2.
 
-<hr />
+**[QuantumShield](https://github.com/KushalMaji/QuantumShield)**
+Real-time, end-to-end encrypted chat secured with post-quantum cryptography (ML-KEM).
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/kushalmaji">GitHub</a></td>
-</tr>
-</table>
+**[ShortLink](https://github.com/KushalMaji/ShortLink)**
+Socket-based URL shortener with click analytics, written in pure Java.
 
-<p align="center"><sub>Kushal · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kushalmaji">GitSkins</a></sub></p>
+---
+
+### 🛠 Stack
+`TypeScript` · `Node.js` · `Express` · `Docker` · `GitHub Actions` · `AWS EC2` · `Java` · `Shell`
+
+### 📫 Reach me
+[GitHub](https://github.com/KushalMaji) · [LinkedIn](#) · [Email](mailto:you@example.com)
