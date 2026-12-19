@@ -69,7 +69,3 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 <a href="https://www.linkedin.com/in/kushal-maji-578688420/">
     linkedin
 </a>
-</br>
-<a href=kushalmajiwork@gmail.com>
-  email
-</a>
