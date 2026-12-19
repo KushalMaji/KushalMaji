@@ -6,7 +6,6 @@
   <a href="https://www.linkedin.com/in/kushal-maji-578688420/">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" />
   </a>
-  &nbsp;
   <a href="mailto:kushalmajiwork@gmail.com">
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=8b5cf6" alt="Email" />
   </a>
@@ -75,7 +74,6 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 
 ## 05 / Contact
 
-Open to interesting work and good conversations. <br/>
+Open to interesting work and good conversations. <br/></br>
 kushalmajiwork@example.com
 
-<br/>
