@@ -1,59 +1,118 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3178c6&height=180&section=header&text=Kushal%20Maji&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Building%20useful%20software%2C%20in%20public&descSize=16&descAlignY=58" width="100%" alt="header" />
+<br/>
+
+<h1 align="center">Kushal Maji</h1>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=3178C6&center=true&vCenter=true&width=560&lines=TypeScript+first.;CI%2FCD+and+cloud+deployment.;Post-quantum+cryptography.;Systems+written+from+scratch." alt="typing" />
-  </a>
+  Software engineer building developer infrastructure and secure systems.
 </p>
 
+<p align="center">
+  <a href="#about">About</a> &nbsp;/&nbsp;
+  <a href="#projects">Projects</a> &nbsp;/&nbsp;
+  <a href="#stack">Stack</a> &nbsp;/&nbsp;
+  <a href="#activity">Activity</a> &nbsp;/&nbsp;
+  <a href="#contact">Contact</a>
+</p>
+
+<br/>
 <br/>
 
 ## About
 
-I build full-stack tools with a focus on infrastructure, security and performance: pipelines that ship code, chat that resists quantum attacks, and servers written close to the metal.
+I like work that sits close to the foundations: the pipelines that ship software, the cryptography that protects it, and the networking underneath it. Most of my code is TypeScript, with Java and shell where the problem calls for it.
+
+I build in public and write projects end to end, from the first commit to deployment.
 
 <br/>
+<br/>
 
-## Selected Work
+## Projects
 
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| **[DeployX](https://github.com/KushalMaji/DeployX)** | CI/CD platform that builds, containerizes and deploys Node.js/Express apps | TypeScript, Docker, GitHub Actions, AWS EC2 |
-| **[QuantumShield](https://github.com/KushalMaji/QuantumShield)** | Real-time chat with end-to-end encryption using post-quantum cryptography (ML-KEM) | TypeScript |
-| **[ShortLink](https://github.com/KushalMaji/ShortLink)** | Socket-based URL shortener with click analytics, in pure Java | Java |
+Expand any project for details.
 
+<details>
+<summary><b>DeployX</b> &nbsp;·&nbsp; CI/CD platform</summary>
+<br/>
+
+A platform that takes a Node.js/Express application from source to production: it builds the app, containerizes it with Docker, and deploys it to AWS EC2 through GitHub Actions.
+
+**Stack:** TypeScript, Docker, GitHub Actions, AWS EC2
+
+[View repository](https://github.com/KushalMaji/DeployX)
+
+<br/>
+</details>
+
+<details>
+<summary><b>QuantumShield</b> &nbsp;·&nbsp; Post-quantum encrypted chat</summary>
+<br/>
+
+A real-time chat application with end-to-end encryption. Key exchange uses ML-KEM, a post-quantum scheme, so message confidentiality is designed to hold up against future quantum attacks.
+
+**Stack:** TypeScript
+
+[View repository](https://github.com/KushalMaji/QuantumShield)
+
+<br/>
+</details>
+
+<details>
+<summary><b>ShortLink</b> &nbsp;·&nbsp; URL shortener with analytics</summary>
+<br/>
+
+A URL shortener built on raw sockets in pure Java, with click analytics for each link. It was written without a web framework to understand the protocol layer directly.
+
+**Stack:** Java, Shell
+
+[View repository](https://github.com/KushalMaji/ShortLink)
+
+<br/>
+</details>
+
+<br/>
 <br/>
 
 ## Stack
 
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>TypeScript, Java, Shell</td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>Node.js, Express</td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>Docker, GitHub Actions, AWS EC2</td>
+  </tr>
+  <tr>
+    <td><b>Interests</b></td>
+    <td>CI/CD, applied cryptography, networking</td>
+  </tr>
+</table>
+
+<br/>
+<br/>
+
+## Activity
+
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
-  <img src="https://img.shields.io/badge/Express-0f172a?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=2496ED" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0f172a?style=for-the-badge&logo=githubactions&logoColor=2088FF" />
-  <img src="https://img.shields.io/badge/AWS-0f172a?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
-  <img src="https://img.shields.io/badge/Shell-0f172a?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=KushalMaji&show_icons=true&hide_border=true&theme=transparent&title_color=3178c6&icon_color=3178c6&text_color=8b949e" alt="GitHub stats" />
+  &nbsp;
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushalMaji&layout=compact&hide_border=true&theme=transparent&title_color=3178c6&text_color=8b949e" alt="Top languages" />
 </p>
 
 <br/>
+<br/>
 
-## GitHub Stats
+## Contact
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=KushalMaji&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushalMaji&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" />
+  <a href="https://github.com/KushalMaji"><img src="https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-3178c6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <br/>
-
-## Connect
-
-<p>
-  <a href="https://github.com/KushalMaji"><img src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=0A66C2" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=EA4335" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:0f172a&height=100&section=footer" width="100%" alt="footer" />
