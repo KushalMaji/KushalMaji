@@ -61,11 +61,3 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=KushalMaji&show_icons=true&hide_border=true&theme=transparent&title_color=8b5cf6&icon_color=8b5cf6&text_color=8b949e" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KushalMaji&layout=compact&hide_border=true&theme=transparent&title_color=8b5cf6&text_color=8b949e" alt="Top languages" />
-
-<br/>
-
-## 05 / Contact
-
-<a href="https://www.linkedin.com/in/kushal-maji-578688420/">
-    linkedin
-</a>
