@@ -1,19 +1,19 @@
 <img src="assets/hero.svg" width="100%" alt="Kushal Maji, software engineer" />
-
+ 
+<br/>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/kushal-maji-578688420/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" /></a>
+  <a href="mailto:kushalmajiwork@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=8b5cf6" alt="Email" /></a>
+</p>
+ 
+<p align="center">
+  <a href="mailto:you@example.com"><img src="assets/lets-talk.svg" width="150" alt="Let's Talk" /></a>
+</p>
+ 
+<br/>
 <br/>
 
-<a href="https://github.com/KushalMaji"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=8b5cf6" alt="GitHub" /></a>
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" /></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=8b5cf6" alt="Email" /></a>
-
-<br/>
-<br/>
-
-<a href="mailto:you@example.com"><img src="assets/lets-talk.svg" width="150" alt="Let's Talk" /></a>
-
-<br/>
-<br/>
-<br/>
 
 ## 01 / About
 
