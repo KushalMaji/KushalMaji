@@ -78,6 +78,6 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 
 Open to interesting work and good conversations.
 
-<a href="mailto:kushalmajiwork@example.com"></a>
+"mailto:kushalmajiwork@example.com"
 
 <br/>
