@@ -67,7 +67,7 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 ## 05 / Contact
 
 Open to interesting work and good conversations. <br/></br>
-kushalmajiwork@gmail.com
+kushalmajiwork@gmail.com </br>
 <a href="https://www.linkedin.com/in/kushal-maji-578688420/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn" />
+    <alt="LinkedIn" />
 </a>
