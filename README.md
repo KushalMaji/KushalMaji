@@ -12,7 +12,7 @@
 </p>
  
 <p align="center">
-  <a href="mailto:you@example.com"><img src="assets/lets-talk.svg" width="150" alt="Let's Talk" /></a>
+  <a href="mailto:kushalmajiwork@gmail.com"><img src="assets/lets-talk.svg" width="150" alt="Let's Talk" /></a>
 </p>
  
 <br/>
@@ -75,5 +75,5 @@ Most of my code is TypeScript, with Java and shell where the problem calls for i
 ## 05 / Contact
 
 Open to interesting work and good conversations. <br/></br>
-kushalmajiwork@example.com
+kushalmajiwork@gmail.com
 
