@@ -7,7 +7,6 @@
   <a href="mailto:kushalmajiwork@gmail.com"><img src="assets/lets-talk.svg" width="150" alt="Let's Talk" /></a>
 </p>
  
-<br/>
 
 ## 01 / About
 
